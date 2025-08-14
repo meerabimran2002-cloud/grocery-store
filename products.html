@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshMart • Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo"></div>
+        <h1>FreshMart Grocers</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html" class="active">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Products Section -->
+  <main class="container">
+    <section class="products">
+      <h2>Our Products</h2>
+      
+      <!-- Fruits -->
+      <div class="product-category">
+        <h3>Fruits 🍎</h3>
+        <div class="grid cols-4">
+          <div class="card">
+            <img src="apple.jpg" alt="Apple">
+            <div class="content">
+              <h4>Apple</h4>
+              <p>Price: ₹560 / kg</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="orange.jpg" alt="orange">
+            <div class="content">
+              <h4>orange</h4>
+              <p>Price: ₹280 / dozen</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vegetables -->
+      <div class="product-category">
+        <h3>Vegetables 🥦</h3>
+        <div class="grid cols-4">
+          <div class="card">
+            <img src="tomato.jpg" alt="Tomato">
+            <div class="content">
+              <h4>Tomato</h4>
+              <p>Price: ₹420 / kg</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="patato.jpg" alt="Potato">
+            <div class="content">
+              <h4>Potato</h4>
+              <p>Price: ₹280 / kg</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soft Drinks -->
+      <div class="product-category">
+        <h3>Soft Drinks 🥤</h3>
+        <div class="grid cols-4">
+          <div class="card">
+            <img src="coke.jpg" alt="Cola">
+            <div class="content">
+              <h4>Cola</h4>
+              <p>Price: ₹224 / 1.5 Litre</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="juice.jpg" alt="Fruit Juice">
+            <div class="content">
+              <h4>Fruit Juice</h4>
+              <p>Price: ₹112 / 1 Litre</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bakery -->
+      <div class="product-category">
+        <h3>Bakery 🍞</h3>
+        <div class="grid cols-4">
+          <div class="card">
+            <img src="bread.jpg" alt="Bread">
+            <div class="content">
+              <h4>Bread</h4>
+              <p>Price: ₹336 / loaf</p>
+            </div>
+          </div>
+          <div class="card">
+            <img src="cake.jpg" alt="Cake">
+            <div class="content">
+              <h4>Cake</h4>
+              <p>Price: ₹1400 / piece</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">© <span id="y"></span> FreshMart Grocers</div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

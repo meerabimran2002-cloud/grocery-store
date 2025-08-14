@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshMart • About</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo"></div>
+        <h1>FreshMart Grocers</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <main class="container">
+    <section class="about">
+      <h2>About FreshMart</h2>
+      <p>At FreshMart, we believe in providing the freshest groceries straight to your doorstep. Our mission is to make healthy and high-quality products accessible to everyone.</p>
+      
+      <div class="grid cols-4">
+        <div class="card">
+          <img src="pick 2.jpg" alt="Mission">
+          <div class="content">
+            <h4>Our Mission</h4>
+            <p>Deliver fresh, healthy groceries with unmatched quality and service.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="pick1.jpg" alt="Vision">
+          <div class="content">
+            <h4>Our Vision</h4>
+            <p>Become the most trusted grocery brand in your neighborhood.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="pick3.jpg" alt="Values">
+          <div class="content">
+            <h4>Our Values</h4>
+            <p>Integrity, quality, and customer satisfaction are at our core.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="pick4.jpg" alt="Team">
+          <div class="content">
+            <h4>Our Team</h4>
+            <p>A dedicated team of professionals passionate about fresh groceries.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">© <span id="y"></span> FreshMart Grocers</div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

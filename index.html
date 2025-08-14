@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshMart • Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo"></div>
+        <h1>FreshMart Grocers</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main class="container">
+    <section class="hero">
+      <h2>Fresh & Healthy Groceries Delivered</h2>
+      <p>Your one-stop shop for fruits, vegetables, dairy, and daily essentials.</p>
+      
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+      <h2>Shop by Category</h2>
+      <div class="grid cols-4">
+        <div class="card">
+          <img src="fruit1.jpg" alt="Fruits">
+          <div class="content"><h4>Fruits</h4></div>
+        </div>
+        <div class="card">
+          <img src="veg1.jpg" alt="Vegetables">
+          <div class="content"><h4>Vegetables</h4></div>
+        </div>
+        <div class="card">
+          <img src="soft drinks.jpg" alt="Soft Drinks">
+          <div class="content"><h4>Soft Drinks</h4></div>
+        </div>
+        <div class="card">
+          <img src="bak1.jpg" alt="Bakery">
+          <div class="content"><h4>Bakery</h4></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">© <span id="y"></span> FreshMart Grocers</div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
